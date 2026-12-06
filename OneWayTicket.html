@@ -1,0 +1,143 @@
+<!DOCTYPE HTML>
+<!--
+	Fractal by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>One Way Ticket</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
+
+		<!-- One -->
+			<section id="one" class="wrapper style2 special">
+				<header class="major">
+                    <ul class="actions special">
+                        <li><a href="index.html" class="button">Home</a></li>
+                    </ul>
+					<h2>One Way Ticket</h2>
+                    Exhibit at National Museum of Science and Technology Stockholm, January 2027
+                    
+                    <!-- <a href="https://fridagrutzky.itch.io/datingsimulatorsimulator" class="clickable"><h4>https://fridagrutzky.itch.io/datingsimulatorsimulator</h4></a> -->
+                    <h6>Development: <br/>
+                        Eric Karlsson<br/>
+                        Björn Forsberg<br/>
+                        Frida Grutzky<br/>
+                        Alice Hellström<br/>
+                        Izzy Holloway<br/>
+                        Hanna Westlander<br/>
+                        Kevin Stålberg<br/>
+                        Sadra Yaghobsadeh<br/>
+                    </h6>
+				</header>
+			</section>
+
+		<!-- Two -->
+			<section id="two" class="wrapper">
+				<div class="inner alt">
+					<section class="spotlight">
+						<div class="image"><img src="images/OneWayTicket/OneWayTicket_Logo.png" alt="" /></div>
+						<div class="content">
+                            <h3>Intro</h3>
+							<p>Third-person mystery game taking place inside a train where knowledge is your only progression. The player has until 19:00 to unravel the secrets
+								of the train before a bomb explodes, where the gameloop starts over.
+                            </p>
+						</div>
+					</section>
+
+					<section class="spotlight">
+						<div class="image"><img src="images/OneWayTicket/PROJ - PCG_Debug2.png" alt="" /></div>
+						<div class="content">
+							<h3>Role and PCG</h3>
+                            <p>Main responsibility for the PCG-system which generates terrain and the foliage that populates the world. Co-architect of the game's "Tree of Knowledge"
+                                and designer of various puzzles.<br/>
+
+                                <h5><i>Sampling</i></h5>
+                                Normal distribution sampling places points purely by probability without spacing rules. This usually results in clustering of foliage and large
+                                empty spaces, which are not nature-like. Method of choice for generating foliage is instead Poisson-Disk sampling. The sampling enforces 
+                                a minimum distance between points so that foliage spreads out evenly without clumping together. 
+                                <br/><br/>
+                                <i>Debug: red - train track, cyan - water, yellow - steep angles, dark-blue - Poisson-culling.</i>
+                                <br/><br/>
+
+                            <video width="512" height="384" controls>
+                                <source src="videos/OneWayTicket/PCG4 - Causeway in Lake.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                            <br/>
+                                <i>Procedurally generated causeway in a lake.</i>
+
+                                <br/><br/>
+                            </p>
+
+						</div>
+					</section>
+
+                    <section class="spotlight">
+
+						<div class="content">
+							<h3>Curved Shader</h3>
+                            <p>The train never moves in game to simplify physics onboard. To strengthen the feel of the illusion a Shader is used to simulate terrain 
+                                bending in any direction - up or down, left or right.
+                                <br/>
+                            <video width="512" height="384" controls>
+                                <source src="videos/OneWayTicket/PCG6 - Cylindrical Curved World Shader.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                            </p>
+
+						</div>
+					</section>
+					<section class="spotlight">
+						<div class="videos">
+							<h3>Work in Progress - ETA January</h3>
+                            <h6>The game is set to be released january 2027. Scheduled to exhibit on National Museum of Science and Technology (Stockholm).</h6>
+							<img src="images/OneWayTicket/OneWayTicket_Logo.png" width="800" height="800" controls alt="Hej">
+                            <br/>
+						</div>
+					</section>
+					<!-- <section class="special">
+						<ul class="icons labeled">
+							<li><span class="icon solid fa-camera-retro"><span class="label">Ipsum lorem accumsan</span></span></li>
+							<li><span class="icon solid fa-sync"><span class="label">Sed vehicula elementum</span></span></li>
+							<li><span class="icon solid fa-cloud"><span class="label">Elit fusce consequat</span></span></li>
+							<li><span class="icon solid fa-code"><span class="label">Lorem nullam tempus</span></span></li>
+							<li><span class="icon solid fa-desktop"><span class="label">Adipiscing amet sapien</span></span></li>
+						</ul>
+					</section> -->
+				</div>
+			</section>
+
+		<!-- Three -->
+			<section id="three" class="wrapper style2 special">
+				<ul class="actions special">
+					<!-- <li><a href="#" class="button primary icon solid fa-download">Download</a></li> -->
+					<li><a href="index.html" class="button">Home</a></li>
+				</ul>
+			</section>
+
+		<!-- Footer -->
+			<footer id="footer">
+				<ul class="icons">
+					<!-- <li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li> -->
+					<li><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/bj%C3%B6rn-forsberg-009607271/" class="icon brands fa-linkedin"><span class="label">LinkedIn</span></a></li>
+					<!-- <li><a href="#" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li> -->
+				</ul>
+				<p class="copyright">&copy; Kuronity. Site Credits: <a href="http://html5up.net">HTML5 UP</a></p>
+			</footer>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.scrolly.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>

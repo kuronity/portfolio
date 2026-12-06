@@ -1,0 +1,139 @@
+<!DOCTYPE HTML>
+<!--
+	Fractal by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>One Way Ticket</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
+
+		<!-- One -->
+			<section id="one" class="wrapper style2 special">
+				<header class="major">
+                    <ul class="actions special">
+                        <li><a href="index.html" class="button">Home</a></li>
+                    </ul>
+					<h2>Planet Red</h2>
+                    Link: coming
+                    <!-- <a href="https://fridagrutzky.itch.io/datingsimulatorsimulator" class="clickable"><h4>https://fridagrutzky.itch.io/datingsimulatorsimulator</h4></a> -->
+                    <h6>Development: <br/>
+                        Eric Karlsson<br/>
+                        Björn Forsberg<br/>
+                        Frida Grutzky<br/>
+                        Alexander Trulsson<br/>
+                        Saga Palm<br/>
+                        Emil Johansson<br/>
+                        Kevin Stålberg<br/>
+                        Robin Karlsson<br/>
+                    </h6>
+				</header>
+			</section>
+
+		<!-- Two -->
+			<section id="two" class="wrapper">
+				<div class="inner alt">
+					<section class="spotlight">
+						<div class="image"><img src="images/PlanetRed/PlanetRed3.webp" alt="" /></div>
+						<div class="content">
+                            <h3>Intro</h3>
+							<p>The players wake up after crashlanding on an alien planet where they need to scavenge and find important technical gadgets stolen by
+                                the local population. The two playable characters are the Mechanic and the Robot, who need to work together using their own, 
+                                independent abilities to solve various problems they are faced with in order to rebuild their spaceship and return home.
+                            </p>
+						</div>
+					</section>
+					<section class="spotlight">
+						<div class="image"><img src="images/PlanetRed/PlanetRed1.jpg" alt="" /></div>
+						<div class="content">
+							<h3>Role</h3>
+                            <p>Responsible for the game's AI system, the weapon and projectile architecture, and the Polarity system that paired with the Magnetic Field
+                                mechanic which makes up a key part of the game. 
+                                <h5><i>Weapon Architecture</i></h5>
+                                Weapon architecture was made up in a traditional way with a WeaponInterface with methods such as Shoot, Reload, CanShoot that are implemented
+                                by a WeaponBase class. From that class specific weapons are created such as the Magnet Gun which shoots projectiles which in turn spawn magnetic fields.
+                                <br/><br/>
+                                <h5><i>Magnetism and Polarity</i></h5>
+                                The Magnetic Fields either attract or repulses the object that comes in contact with it, given that it is Magnetic. The design uses a MagneticComponent
+                                which any actor can get assigned, with a Polarity system which resolves the logic between the field's polarity and its own.
+                                <br/><br/>
+                            </p>
+
+						</div>
+					</section>
+
+					<section class="spotlight">
+						<div class="image"><img src="images/PlanetRed/PlanetRed2.jpg" alt="" /></div>
+						<div class="content">
+							<h3>AI</h3>
+                            <p>The AI system was made with a Blackboard and BehaviorTree setup to control the NPC's.
+                                Three different NPC archetypes were made from a base class that held shared behaviour such as patrolling and idling.
+                                One NPC was of a Guard/Defensive archetype which attacked the players on sight, emitting shockwaves that pushed the player possibly into
+                                undesirable locations (lava, yikes).
+                                <br/><br/>
+                                Another NPC was of a Fleeing archetype, holding important items which are part of a final boss-like encounter where the player has to catch the NPC's and make
+                                them eject the important item.
+                                To keep performance optimal, the NPC's tickrate and behaviours were varied based on player proximity.
+                        
+                                <br/><br/>
+                            </p>
+
+						</div>
+					</section>
+
+					<section class="spotlight">
+						<div class="videos">
+							<h3>Magnetic Field repulsion</h3>
+                            <h6>The Robot responds differently to the fields, based on his inherent polarity state.</h6>
+							<img src="images/PlanetRed/PlanetRed1_Compress1.gif" width="640" height="480" controls alt="Hej">
+                            <br/>
+                            <h3>Magnetic Field attraction</h3>
+							<img src="images/PlanetRed/PlanetRed_BlaMagnet_Compress1.gif" width="640" height="480" controls alt="Hej">
+						</div>
+					</section>
+					<!-- <section class="special">
+						<ul class="icons labeled">
+							<li><span class="icon solid fa-camera-retro"><span class="label">Ipsum lorem accumsan</span></span></li>
+							<li><span class="icon solid fa-sync"><span class="label">Sed vehicula elementum</span></span></li>
+							<li><span class="icon solid fa-cloud"><span class="label">Elit fusce consequat</span></span></li>
+							<li><span class="icon solid fa-code"><span class="label">Lorem nullam tempus</span></span></li>
+							<li><span class="icon solid fa-desktop"><span class="label">Adipiscing amet sapien</span></span></li>
+						</ul>
+					</section> -->
+				</div>
+			</section>
+
+		<!-- Three -->
+			<section id="three" class="wrapper style2 special">
+				<ul class="actions special">
+					<!-- <li><a href="#" class="button primary icon solid fa-download">Download</a></li> -->
+					<li><a href="index.html" class="button">Home</a></li>
+				</ul>
+			</section>
+
+		<!-- Footer -->
+			<footer id="footer">
+				<ul class="icons">
+					<!-- <li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li> -->
+					<li><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/bj%C3%B6rn-forsberg-009607271/" class="icon brands fa-linkedin"><span class="label">LinkedIn</span></a></li>
+					<!-- <li><a href="#" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li> -->
+				</ul>
+				<p class="copyright">&copy; Kuronity. Site Credits: <a href="http://html5up.net">HTML5 UP</a></p>
+			</footer>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.scrolly.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>
